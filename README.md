@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Arefeh Sani 👋
 
-<!--
-**arysani/arysani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am a Computer Science master's student at Texas Tech University with a growing focus on front-end development. I enjoy building practical, user-friendly web applications and continuously improving my programming skills through coursework and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Master's student in Computer Science
+- 💻 Aspiring Front-End Developer
+- 🌱 Currently developing my skills in JavaScript, HTML, CSS, and React
+- 🛠️ Building projects to strengthen my portfolio and problem-solving abilities
+- 📍 Based in Austin, Texas
+
+## Technical Skills
+
+**Languages:** JavaScript, Python, HTML, CSS  
+**Tools:** Git, GitHub, Visual Studio Code  
+**Currently Learning:** React and modern front-end development
+
+## Current Goal
+
+My goal is to build a strong portfolio and begin my professional career as a front-end developer.
