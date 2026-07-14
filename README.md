@@ -8,7 +8,7 @@ I am a Computer Science master's student at Texas Tech University with a growing
 - 💻 Aspiring Front-End Developer
 - 🌱 Currently developing my skills in JavaScript, HTML, CSS, and React
 - 🛠️ Building projects to strengthen my portfolio and problem-solving abilities
-- 📍 Based in Austin, Texas
+  
 
 ## Technical Skills
 
