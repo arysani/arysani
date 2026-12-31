@@ -12,7 +12,7 @@ I am a Computer Science master's student at Texas Tech University with a growing
 
 ## Technical Skills
 
-**Languages:** JavaScript, Python, HTML, CSS  
+**Languages:** JavaScript, Python, HTML, CSS, Nextjs, React
 **Tools:** Git, GitHub, Visual Studio Code  
 **Currently Learning:** React and modern front-end development
 
